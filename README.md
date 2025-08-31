@@ -1,0 +1,2 @@
+# PrivacyPolicyPanchang
+Privacy Policies
